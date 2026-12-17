@@ -1,0 +1,177 @@
+/* ===================================================================== */
+/* SELF-HOSTED FONTS (Inter & JetBrains Mono)                            */
+/* Place downloaded .woff2 files in assets/fonts/                        */
+/* ===================================================================== */
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../assets/fonts/Inter-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../assets/fonts/Inter-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../assets/fonts/Inter-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../assets/fonts/Inter-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../assets/fonts/Inter-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../assets/fonts/Inter-ExtraBold.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('../assets/fonts/JetBrainsMono-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('../assets/fonts/JetBrainsMono-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('../assets/fonts/JetBrainsMono-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('../assets/fonts/JetBrainsMono-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ===================================================================== */
+/* BASE & BRAND STYLES                                                   */
+/* ===================================================================== */
+
+body {
+  background-color: #070B14;
+  color: #F8FAFC;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Electric blue to bright mint/emerald green gradient text matching ArthForge brand */
+.text-gradient-brand {
+  background: linear-gradient(95deg, #2563EB 0%, #06B6D4 48%, #10B981 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Primary CTA button gradient: Royal Blue -> Cyan -> Emerald Green */
+.btn-gradient-brand {
+  background: linear-gradient(95deg, #2563EB 0%, #0EA5E9 52%, #10B981 100%);
+}
+
+/* Glowing cyan-blue & emerald ring aura behind hero visual */
+.dashboard-aura {
+  background: radial-gradient(circle at 50% 50%, rgba(37, 99, 235, 0.34), rgba(16, 185, 129, 0.2) 52%, transparent 74%);
+}
+
+.dashboard-aura-subtle {
+  background: radial-gradient(circle at 50% 50%, rgba(37, 99, 235, 0.28), rgba(16, 185, 129, 0.16) 52%, transparent 74%);
+}
+
+/* Subtle grid texture overlay */
+.bg-grid-pattern {
+  background-size: 48px 48px;
+  background-image: 
+    linear-gradient(to right, rgba(59, 130, 246, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(59, 130, 246, 0.035) 1px, transparent 1px);
+}
+
+/* Glassmorphism panels matching #0C1220 / #101829 surfaces */
+.glass-panel {
+  background: linear-gradient(145deg, rgba(16, 24, 41, 0.88) 0%, rgba(12, 18, 32, 0.94) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(59, 130, 246, 0.18);
+}
+
+.glass-panel-hover {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass-panel-hover:hover {
+  transform: translateY(-4px);
+  border-color: rgba(56, 189, 248, 0.45);
+  box-shadow: 0 20px 45px -15px rgba(37, 99, 235, 0.3);
+}
+
+/* Clean subtle product card elevation */
+.hero-card-clean {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+}
+.hero-card-clean:hover {
+  transform: translateY(-3px);
+  border-color: rgba(56, 189, 248, 0.35);
+}
+
+/* 3D perspective wrapper on desktop */
+@media (min-width: 1024px) {
+  .hero-mockup-3d {
+    transform: perspective(1200px) rotateY(-8deg) rotateX(3deg);
+    transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .hero-mockup-3d:hover {
+    transform: perspective(1200px) rotateY(-2deg) rotateX(1deg);
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #070B14;
+}
+::-webkit-scrollbar-thumb {
+  background: #1B263B;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2563EB;
+}
